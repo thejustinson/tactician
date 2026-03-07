@@ -265,13 +265,13 @@ export default function Home() {
         </div>
       </section>
 
-      <div className="section-rule">
+      {/* <div className="section-rule">
         <div className="rule-line"></div>
         <div className="rule-diamond"></div>
         <div className="rule-text">Difficulty</div>
         <div className="rule-diamond"></div>
         <div className="rule-line"></div>
-      </div>
+      </div> */}
 
       {/* DIFFICULTY */}
       <section className="diff-section" id="difficulty">
@@ -316,13 +316,13 @@ export default function Home() {
         </div>
       </section>
 
-      <div className="section-rule">
+      {/* <div className="section-rule">
         <div className="rule-line"></div>
         <div className="rule-diamond"></div>
         <div className="rule-text">Features</div>
         <div className="rule-diamond"></div>
         <div className="rule-line"></div>
-      </div>
+      </div> */}
 
       {/* FEATURES */}
       <section className="features-section" id="features">
@@ -330,22 +330,22 @@ export default function Home() {
         <h2 className="section-title reveal reveal-delay-1" style={{ maxWidth: '100%' }}>No fluff. Just chess.</h2>
         <div className="features-grid">
           <div className="feature reveal">
-            <span className="feature-icon">⚡</span>
+            {/* <span className="feature-icon">⚡</span> */}
             <div className="feature-title">Flexible Winning Lines</div>
             <p className="feature-body">Any legal route to checkmate is accepted. Find a brilliant alternative — it counts. The engine validates, not dictates.</p>
           </div>
           <div className="feature reveal reveal-delay-1">
-            <span className="feature-icon">🎯</span>
+            {/* <span className="feature-icon">🎯</span> */}
             <div className="feature-title">3-Attempt Discipline</div>
             <p className="feature-body">Three tries per puzzle. Fail to mate in the stipulated moves and the board resets. Exhaust all three and the solution is revealed.</p>
           </div>
           <div className="feature reveal reveal-delay-2">
-            <span className="feature-icon">♟</span>
+            {/* <span className="feature-icon">♟</span> */}
             <div className="feature-title">Live Opponent Engine</div>
             <p className="feature-body">The computer plays real responses — following the reference line when you&apos;re on-book, and minimax best-play when you diverge.</p>
           </div>
           <div className="feature reveal reveal-delay-3">
-            <span className="feature-icon">📈</span>
+            {/* <span className="feature-icon">📈</span> */}
             <div className="feature-title">Progress Tracking</div>
             <p className="feature-body">Attempted, solved, success rate, streak — all tracked locally and persisted across sessions. Your progress is yours.</p>
           </div>
