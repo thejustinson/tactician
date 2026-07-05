@@ -1,0 +1,22 @@
+{
+  "name": "Tactician Chess",
+  "short_name": "Tactician",
+  "description": "A premium chess platform built for high-stakes competition.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#272626",
+  "theme_color": "#272626",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
